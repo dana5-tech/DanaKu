@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Artikel dan tanya jawab seputar investasi dan dana pensiun.">
+<title>Edukasi | DanaKu</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+<div class="container bar">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">DanaKu</a>
+<nav id="nav" class="nav" aria-label="Navigasi utama">
+<a href="index.html">Beranda</a>
+<a href="kalkulator.html">Kalkulator Pensiun</a>
+<a href="portofolio.html">Portofolio</a>
+<a href="edukasi.html">Edukasi</a>
+</nav>
+<div class="tools">
+<button id="themeBtn" class="icon-btn" type="button" aria-label="Ganti tema gelap/terang"></button>
+<button id="menuBtn" class="icon-btn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-title"><div class="container"><h1>Edukasi investasi</h1><p>Panduan singkat untuk keputusan keuangan yang lebih baik.</p></div></section>
+<section class="section">
+<div class="container">
+<div class="chips" role="group" aria-label="Filter kategori">
+<button class="chip on" type="button" data-k="Semua" aria-pressed="true">Semua</button>
+<button class="chip" type="button" data-k="Dasar" aria-pressed="false">Dasar</button>
+<button class="chip" type="button" data-k="Instrumen" aria-pressed="false">Instrumen</button>
+<button class="chip" type="button" data-k="Strategi" aria-pressed="false">Strategi</button>
+</div>
+<div class="field"><input type="search" id="cariArtikel" placeholder="Cari artikel, misalnya: emas" aria-label="Cari artikel"></div>
+<div class="grid g2" id="artikel"></div>
+</div>
+</section>
+<section class="section alt">
+<div class="container layout">
+<div>
+<h2>Pertanyaan umum</h2>
+<details><summary>Berapa dana pensiun yang ideal?</summary><p>Banyak perencana menyarankan 70–80% dari pengeluaran terakhir, disesuaikan dengan inflasi.</p></details>
+<details><summary>Kapan waktu terbaik mulai berinvestasi?</summary><p>Sesegera mungkin, setelah dana darurat tersedia. Waktu adalah faktor terbesar bunga majemuk.</p></details>
+<details><summary>Apakah data saya aman?</summary><p>Seluruh data tersimpan di localStorage peramban Anda dan tidak dikirim ke server mana pun.</p></details>
+</div>
+<form id="formKontak" class="card" novalidate>
+<h2>Ada pertanyaan?</h2>
+<div class="field"><label for="knama">Nama</label><input type="text" id="knama" name="nama"><span class="error" role="alert"></span></div>
+<div class="field"><label for="kemail">Email</label><input type="email" id="kemail" name="email"><span class="error" role="alert"></span></div>
+<div class="field"><label for="kpesan">Pertanyaan</label><textarea id="kpesan" name="pesan" rows="4"></textarea><span class="error" role="alert"></span></div>
+<button class="btn" type="submit">Kirim pertanyaan</button>
+<p id="pesanKontak" class="alert" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p><strong>DanaKu</strong> – Proyek Akhir Pemrograman Website, Kelompok 5.</p>
+<p>Konten bersifat edukatif dan simulatif, bukan saran keuangan. Hasil investasi nyata dapat berbeda.</p>
+<p>&copy; <span id="year"></span> Kelompok 5. Seluruh data tersimpan lokal di peramban Anda.</p>
+</div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

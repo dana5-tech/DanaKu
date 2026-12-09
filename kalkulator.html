@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hitung dana pensiun dan setoran bulanan dengan memperhitungkan inflasi.">
+<title>Kalkulator Pensiun | DanaKu</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+<div class="container bar">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">DanaKu</a>
+<nav id="nav" class="nav" aria-label="Navigasi utama">
+<a href="index.html">Beranda</a>
+<a href="kalkulator.html">Kalkulator Pensiun</a>
+<a href="portofolio.html">Portofolio</a>
+<a href="edukasi.html">Edukasi</a>
+</nav>
+<div class="tools">
+<button id="themeBtn" class="icon-btn" type="button" aria-label="Ganti tema gelap/terang"></button>
+<button id="menuBtn" class="icon-btn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="page-title"><div class="container"><h1>Kalkulator dana pensiun</h1><p>Isi data Anda, lalu lihat berapa yang perlu ditabung tiap bulan.</p></div></section>
+<section class="section">
+<div class="container layout">
+<form id="formPensiun" class="card" novalidate>
+<h2>Data Anda</h2>
+<div class="row2">
+<div class="field"><label for="usia">Usia saat ini (tahun)</label><input type="number" id="usia" name="usia" placeholder="25" inputmode="numeric"><span class="error" role="alert"></span></div>
+<div class="field"><label for="pensiun">Usia pensiun (tahun)</label><input type="number" id="pensiun" name="pensiun" placeholder="58" inputmode="numeric"><span class="error" role="alert"></span></div>
+</div>
+<div class="field"><label for="biaya">Pengeluaran bulanan saat ini (Rp)</label><input type="number" id="biaya" name="biaya" placeholder="5000000" inputmode="numeric"><span class="error" role="alert"></span></div>
+<div class="row2">
+<div class="field"><label for="lama">Lama masa pensiun (tahun)</label><input type="number" id="lama" name="lama" value="20" inputmode="numeric"><span class="error" role="alert"></span></div>
+<div class="field"><label for="tabungan">Tabungan saat ini (Rp)</label><input type="number" id="tabungan" name="tabungan" value="0" inputmode="numeric"><span class="error" role="alert"></span></div>
+</div>
+<div class="row2">
+<div class="field"><label for="inflasi">Inflasi per tahun (%)</label><input type="number" id="inflasi" name="inflasi" value="4" step="0.1"><span class="error" role="alert"></span></div>
+<div class="field"><label for="imbal">Imbal hasil per tahun (%)</label><input type="number" id="imbal" name="imbal" value="8" step="0.1"><span class="error" role="alert"></span></div>
+</div>
+<p class="hint">Asumsi inflasi dan imbal hasil bersifat perkiraan. Sesuaikan dengan profil risiko Anda.</p>
+<div class="btns"><button class="btn" type="submit">Hitung rencana</button><button class="btn line" type="reset">Reset</button></div>
+<p id="pesan" class="alert" aria-live="polite"></p>
+</form>
+<section class="card" aria-live="polite" aria-labelledby="hasilJudul">
+<h2 id="hasilJudul" class="hint" style="font-family:inherit;font-size:.9rem">Hasil perhitungan</h2>
+<div id="hasil"><p class="empty">Isi formulir lalu tekan Hitung rencana untuk melihat hasilnya.</p></div>
+</section>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p><strong>DanaKu</strong> – Proyek Akhir Pemrograman Website, Kelompok 5.</p>
+<p>Konten bersifat edukatif dan simulatif, bukan saran keuangan. Hasil investasi nyata dapat berbeda.</p>
+<p>&copy; <span id="year"></span> Kelompok 5. Seluruh data tersimpan lokal di peramban Anda.</p>
+</div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

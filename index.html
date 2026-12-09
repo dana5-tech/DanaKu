@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DanaKu: simulasi investasi, perencana dana pensiun, dan pelacak portofolio.">
+<title>Beranda | DanaKu</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<header class="site-header">
+<div class="container bar">
+<a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">DanaKu</a>
+<nav id="nav" class="nav" aria-label="Navigasi utama">
+<a href="index.html">Beranda</a>
+<a href="kalkulator.html">Kalkulator Pensiun</a>
+<a href="portofolio.html">Portofolio</a>
+<a href="edukasi.html">Edukasi</a>
+</nav>
+<div class="tools">
+<button id="themeBtn" class="icon-btn" type="button" aria-label="Ganti tema gelap/terang"></button>
+<button id="menuBtn" class="icon-btn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<h1>Pensiun tenang dimulai dari setoran kecil hari ini</h1>
+<p class="lead">DanaKu membantu Anda menghitung dana pensiun, memantau portofolio investasi, dan memahami dasar investasi dengan bahasa yang sederhana.</p>
+<div class="btns">
+<a class="btn" href="kalkulator.html">Hitung dana pensiun</a>
+<a class="btn ghost" href="portofolio.html">Kelola portofolio</a>
+</div>
+</div>
+<aside class="sim" aria-labelledby="simTitle">
+<h2 id="simTitle">Berapa hasil investasi rutin Anda?</h2>
+<form id="quick" onsubmit="return false">
+<label for="qSetor">Setoran per bulan <output id="qSetorV"></output></label>
+<input type="range" id="qSetor" min="100000" max="5000000" step="100000" value="1000000">
+<label for="qTahun">Jangka waktu <output id="qTahunV"></output></label>
+<input type="range" id="qTahun" min="5" max="40" step="1" value="25">
+</form>
+<p class="hint">Asumsi imbal hasil 8% per tahun. Batang menunjukkan nilai tiap tahun.</p>
+<p class="sim-result" id="qHasil" aria-live="polite"></p>
+<div class="mini-chart" id="qChart" role="img" aria-label="Grafik pertumbuhan investasi"></div>
+</aside>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="head"><h2>Tiga alat dalam satu tempat</h2><p>Semua dirancang untuk pemula: isi angka, lihat hasilnya, simpan rencana.</p></div>
+<div class="grid g3">
+<article class="card"><div class="ic" aria-hidden="true">🧮</div><h3>Kalkulator pensiun</h3><p>Hitung dana yang dibutuhkan dengan memperhitungkan inflasi, lalu lihat setoran bulanan yang disarankan.</p></article>
+<article class="card"><div class="ic" aria-hidden="true">📊</div><h3>Portofolio investasi</h3><p>Catat saham, reksa dana, emas, dan lainnya. Pantau keuntungan serta komposisi aset Anda.</p></article>
+<article class="card"><div class="ic" aria-hidden="true">📚</div><h3>Edukasi keuangan</h3><p>Artikel singkat dan tanya jawab seputar investasi, dana darurat, dan strategi jangka panjang.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section alt">
+<div class="container">
+<div class="head"><h2>Cara memulai</h2></div>
+<ol class="steps">
+<li><h3>Hitung kebutuhan</h3><p>Masukkan usia, pengeluaran, dan target pensiun di kalkulator.</p></li>
+<li><h3>Catat investasi</h3><p>Tambahkan aset yang sudah Anda miliki ke portofolio.</p></li>
+<li><h3>Pelajari strateginya</h3><p>Baca panduan agar keputusan Anda lebih percaya diri.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="cta">
+<div class="container">
+<h2>Mulai rencanakan masa pensiun Anda</h2>
+<p>Gratis, tanpa akun. Data Anda tersimpan di perangkat sendiri.</p>
+<a class="btn" href="kalkulator.html">Buka kalkulator</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p><strong>DanaKu</strong> – Proyek Akhir Pemrograman Website, Kelompok 5.</p>
+<p>Konten bersifat edukatif dan simulatif, bukan saran keuangan. Hasil investasi nyata dapat berbeda.</p>
+<p>&copy; <span id="year"></span> Kelompok 5. Seluruh data tersimpan lokal di peramban Anda.</p>
+</div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
